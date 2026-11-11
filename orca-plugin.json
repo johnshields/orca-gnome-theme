@@ -4,7 +4,7 @@
   "name": "Fedora GNOME Themes",
   "version": "0.1.0",
   "execution": "data",
-  "description": "Gnome Dark and Light app, syntax and terminal themes, ported from the Fedora GNOME light & dark themes for VS Code by Oliver Fink.",
+  "description": "GNOME dark and light themes with a washed black terminal and chat, ported from the Fedora GNOME VS Code themes by Oliver Fink.",
   "license": "MIT",
   "repository": "https://github.com/johnshields/orca-gnome-theme",
   "engines": {
